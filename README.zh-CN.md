@@ -240,4 +240,4 @@ macOS 菜单栏中的常驻紧凑指标展示，建议更新为当前较大的�
 
 ## 许可证
 
-本项目采用 MIT License。详细内容请查看 [LICENSE](LICENSE) 文件。
+本项目采用 MITNC-1.0 License。详细内容请查看 [LICENSE](LICENSE) 文件。
